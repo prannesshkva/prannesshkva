@@ -8,7 +8,7 @@
   <a href="https://doi.org/10.17605/OSF.IO/7R46Z"><img src="https://img.shields.io/badge/DOI-10.17605%2FOSF.IO%2F7R46Z-0A66C2?style=flat-square" alt="DOI" /></a>
   <a href="https://huggingface.co/prannesshkva"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
   <a href="https://smith.langchain.com/public/71010a71-b6cf-4e07-b6db-2d3553ad4a3a/r"><img src="https://img.shields.io/badge/LangSmith-Verified%20Trace-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangSmith" /></a>
-  <a href="https://leetcode.com/u/prannesshkva/"><img src="https://img.shields.io/badge/LeetCode-700%2B%20Solved-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://leetcode.com/u/prannesshkva/"><img src="https://img.shields.io/badge/LeetCode-750%2B%20Solved-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </p>
 
 ---
