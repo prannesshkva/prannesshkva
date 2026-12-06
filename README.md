@@ -22,7 +22,7 @@ While most agentic architectures rely on fragile heuristic prompt chains and cos
 * **Zero-Token Latency & Cost Optimization**: Pioneered exact PyTorch autograd Jacobian sensitivity routing in production ([Ael-Agents](https://github.com/prannesshkva/Ael-Agents)), replacing multi-thousand-token supervisor LLMs with $<15\text{ ms}$ CPU tensor gates (**93.7% token reduction**).
 * **Deterministic Programmatic Verification**: Replaced speculative LLM hallucinations with sandboxed programmatic execution (Python, SciPy RK45 ODE solvers, RDKit compilers) that run numerical unit tests *before* returning responses.
 * **Production Systems & State Space Mastery**: Architected continuous Lie-group SSMs ([QU-SSM](https://github.com/prannesshkva/QU-SSM), ranked **#1, #2, and #3 Trending on Hugging Face**) with custom CUDA C++ kernels to bypass the memory wall with $O(1)$ recurrent scaling.
-* **End-to-End Mechanical Sympathy**: Backed by **700+ LeetCode algorithmic solutions**, translating theoretical complexity bounds into high-throughput microservices using **LangGraph, FastAPI, Redis, Docker, and the Model Context Protocol (MCP)**.
+* **End-to-End Mechanical Sympathy**: Backed by **750+ LeetCode algorithmic solutions**, translating theoretical complexity bounds into high-throughput microservices using **LangGraph, FastAPI, Redis, Docker, and the Model Context Protocol (MCP)**.
 
 ---
 
